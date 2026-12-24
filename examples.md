@@ -222,6 +222,16 @@ This is your opportunity to build connection and trust with him. He needs a soli
 ---
 
 ## License
+Copyright © 2026 Robert G. Brown II. All rights reserved.
 
-© Robert G. Brown II. All rights reserved.  
-*free and available for personal use.  No commercial applications.*
+The CARE Framework and its accompanying AI instructions, documentation, and examples are made freely available for personal, non-commercial use.
+
+You may:
+- Download and use the materials in your preferred AI platform.
+- Share the original, unmodified materials with others at no charge.
+- Adapt the AI instructions privately for your personal needs.
+All shared copies must retain the original copyright notice and attribution to Robert G. Brown II as the creator of the CARE Framework.
+
+Commercial use, resale, incorporation into commercial products or services, and public distribution of modified versions require prior written permission from Robert G. Brown II.
+
+All rights not expressly granted are reserved.
